@@ -1,0 +1,7 @@
+﻿.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.db
+Tiny_Second-hand_Shopping_Platform_개발보고서.docx
+시스템설계.txt
